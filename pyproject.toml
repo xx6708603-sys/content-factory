@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "content-factory"
+version = "0.1.0"
+description = "Template-based batch social-content planning: topic pool, scheduling, per-platform variants, storyboards, dedupe and performance analysis."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "content-factory contributors" }]
+keywords = ["content-calendar", "social-media", "scheduling", "storyboard", "analytics"]
+dependencies = []
+
+[project.scripts]
+content-factory = "content_factory.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["content_factory*"]
